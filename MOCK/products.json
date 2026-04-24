@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Amul Masti",
+    "price": 15,
+    "image": "https://4.imimg.com/data4/GS/RA/ANDROID-17923575/product-500x500.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "IQOO Z10 Lite ",
+    "price": 15999,
+    "image": "https://images-eu.ssl-images-amazon.com/images/I/61vww2LWl9L._AC_UL375_SR375,375_.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Amazon Basics Powerbank",
+    "price": 3000,
+    "image": "https://www.hindustantimes.com/ht-img/img/2023/10/23/550x309/amazon_basic_products_1698057274690_1698057298415.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Maggi Spicy Cheesy Cuppa",
+    "price": 60,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSIDB2pE497V7dUqmzwzGA32_YpzYE7PwlZs88CBa5Uuv0tohITcoZUoEKks-ylk_vgYjj6E3kfHmQh_ARqYDF6bPqmpOrhCBgTnim-CT94x7rTcKbMe21w3ycekrRfCSUqtbAIEQ&usqp=CAc"
+  },
+  {
+    "id": 5,
+    "name": "JBL Bluetooth Speaker",
+    "price": 3000,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Titan Regalia Opulent LII",
+    "price": 10995,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRt_iL-m0xq8tL0S9VLKxbQzZPFyrsdzVr1I8T37RHDOfz1bWaRZoihyAr_P7-vOJCQbXHynp2ei8Vhv61vg3Z6JiMttqYaflv9lrdGIWA8klPN2_tkDk-hasyZ6unYnwvi8X3-SzI&usqp=CAc"
+  }
+]
